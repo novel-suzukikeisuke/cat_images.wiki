@@ -26,4 +26,7 @@ const nestedArray = [1, [2, 3], [4, [5, 6]]];
 const flattenedArray = nestedArray.flat();
 console.log(flattenedArray); // [1, 2, 3, 4, [5, 6]]
 
+# <style>
+- `object-fit: cover` : 画像の大きさを指定することで表示領域にうまくフィットさせる
+
 
