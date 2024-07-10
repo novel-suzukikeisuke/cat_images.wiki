@@ -48,6 +48,11 @@ console.log(flattenedArray); // [1, 2, 3, 4, [5, 6]]
 const favoriteArray = JSON.parse(localStorage.getItem('favorites') || '[]');
 - || は論理 OR 演算子　（null または undefined などの「偽」の値を返す場合（つまり、キー 'favorites' がローカルストレージに存在しない場合）、右側の '[]' を返す）
 ```
+- `slice()` : startからendまでの配列の範囲のアイテムを取り出す
+- `Math.ceil()` : 引数として与えた数以上の最小の整数を返す
+```
+Math.ceil(10 / 8); // 結果は 2 (1ページは完全に埋まり、2ページ目に2個のアイテムがある)
+```
 
 # <style>
 - `flex: 1 1 calc(25% - 10px);` : 親要素の２５％から10px引いたアイテム幅
