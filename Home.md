@@ -35,6 +35,16 @@ console.log(map1);　//出力結果 : [2, 8, 18, 32]
 const nestedArray = [1, [2, 3], [4, [5, 6]]];
 const flattenedArray = nestedArray.flat();
 console.log(flattenedArray); // [1, 2, 3, 4, [5, 6]]
+```
+- `Array.from()` : 配列に変更する
+- `JSON.stringify()` : JavaScript のオブジェクトや値を JSON 文字列に変換
+- `JSON.parse()` : 文字列を JSON として解析し、文字列によって記述されている JavaScript の値やオブジェクトを構築
+- `localStorage.setItem('key', 'value1')` : ローカルストレージに保存する
+- `localStorage.getItem('key')` : ローカルストレージから情報を取得する
+```js
+const favoriteArray = JSON.parse(localStorage.getItem('favorites') || '[]');
+- || は論理 OR 演算子　（null または undefined などの「偽」の値を返す場合（つまり、キー 'favorites' がローカルストレージに存在しない場合）、右側の '[]' を返す）
+```
 
 # <style>
 - `flex: 1 1 calc(25% - 10px);` : 親要素の２５％から10px引いたアイテム幅
