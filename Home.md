@@ -57,4 +57,5 @@ const favoriteArray = JSON.parse(localStorage.getItem('favorites') || '[]');
 - `calc()` : CSS のプロパティ値を指定する際に計算を行う
 - `carsol` : マウスポインタがボタンの上にあるときの形状（カーソル）を指定
 - `overflow: auto;` : コンテンツがボックスを超える場合にスクロールバーを表示する
+- `input[type="text"]` : <input type="text"> 要素を指定
 
